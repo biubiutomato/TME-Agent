@@ -46,7 +46,7 @@ Test cases are running on ChatGPT-4o model.
 
 | Case                  | File                          | Description                          | Mode      |
 |-----------------------|-------------------------------|--------------------------------------|-----------|
-| ✈️ Travel Planning   | `cases/travel_planning_case.json` | Multi-step travel booking       | `general` |
+| ✈️ Travel Planning   | `cases/trip_planning_case.json` | Multi-step travel booking       | `general` |
 | 🧑‍🍳 Cooking Planner  | `cases/cooking_case.json`     | Recipe steps, edits, substitutions  | `general` |
 | 📅 Meeting Scheduling | `cases/meeting_scheduling_case.json` | Rescheduling multi-user meetings | `general` |
 | 🛒 Cart Editing       | `cases/cart_editing_case.json` | Add/remove items, undo operations   | `cart`    |
@@ -94,7 +94,7 @@ TME processes user inputs into a structured graph of subtasks, preserving histor
 TME-Agent/
 ├── run_case.py                         # Main script to execute test cases
 ├── cases/                              # JSON input files for test scenarios
-├── assets/                             # Architecture diagrams
+├── v1/                             
 ├── v2/
 │   ├── TaskMemoryStructure.py          # TaskNode & TaskMemoryTree logic
 │   ├── input_splitter.py               # LLM-based instruction decomposition
