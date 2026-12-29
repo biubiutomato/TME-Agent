@@ -1,5 +1,5 @@
 
-# SPDX‑License‑Identifier: Polyform‑Noncommercial‑1.0.0
+# SPDX-License-Identifier: MIT
 """
 memory_tree.py
 
