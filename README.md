@@ -110,9 +110,9 @@ TME-Agent/
 
 ## 🛡️ License & Usage
 
-This project is licensed under the **Polyform Noncommercial License 1.0.0**.  
-- Free for academic and personal use.  
-- For commercial use, please contact the author directly for a license. 📧 Contact: biubiutomato@gmail.com
+This project is open source under the [MIT License](./LICENSE). Commercial use is permitted.
+
+📧 Contact: biubiutomato@gmail.com
 
 ---
 
